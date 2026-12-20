@@ -19,7 +19,8 @@ Before planning or editing, explicitly read:
 ## Workflow
 
 Work arrives through the Contract Master workflow. Claude investigates and plans;
-DeepSeek implements and tests; Codex independently verifies, reviews and merges.
+DeepSeek implements and tests; Antigravity independently verifies and reviews;
+the Codex GitHub App approves and merges.
 Send results to the coordinator. Only the manager writes Linear. Humans handle
 escalations. Follow the task's allowed scope, acceptance criteria and required
 checks. Issues for this repository carry exactly one `repo:cf-mcp-gw` label.
